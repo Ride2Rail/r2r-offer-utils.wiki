@@ -2,8 +2,7 @@
 
 Python script ***"cache_operations.py"*** implements the following procedures:
 
-* 
-'Python
+```Python
 def extract_data_from_cache(
         # cache identifier
         pa_cache,
@@ -13,9 +12,4 @@ def extract_data_from_cache(
         pa_offer_level_items,
         # list of attributes at the tripleg level that should be extracted from the cache
         pa_tripleg_level_items)
-'
-
-```Python
-str = "This is block level code"
-print(str)
 ``` 
