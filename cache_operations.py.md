@@ -14,3 +14,8 @@ def extract_data_from_cache(
         # list of attributes at the tripleg level that should be extracted from the cache
         pa_tripleg_level_items)
 '
+
+```Python
+str = "This is block level code"
+print(str)
+``` 
