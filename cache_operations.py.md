@@ -13,3 +13,11 @@ def extract_data_from_cache(
         # list of attributes at the tripleg level that should be extracted from the cache
         pa_tripleg_level_items)
 ``` 
+
+### Description
+A simple procedure to extract data from the cache. The procedure is applicable inside a feature collector to extract values of a selected determinant factor (attributes) at the offer and at the tripleg level.
+
+### Outputs
+* ***output_offer_level_items*** - dictionary containing values of requested attributed at the offer level. It contains a list of offer identifiers named "offer_ids" and dictionaries containing values of requested attributes identified by offer id
+* ***output_tripleg_level_items*** - dictionary containing values of requested attributed at the tripledlevel. For each offer id it contains a list of tripleg identifiers named "triplegs" and dictionaries containing values of requested attributes identified by composite keys
+
