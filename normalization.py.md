@@ -6,7 +6,7 @@ Python script ***"normalization.py"*** implements the following procedures:
 
 ```Python
 def zscore(
-# dictionary containing values  of a determinant factor, values are identified by offer identifiers as keys
+# a dictionary containing values  of a determinant factor, values are identified by offer identifiers as keys
 offers: Mapping, 
 # binary value indicating whether resulting weights need to be flipped (i.e. substracted from 1)
 flipped = False) -> Mapping:
@@ -19,7 +19,7 @@ A procedure implementing calculation of the z-score weights for a determinant fa
 
 ```Python
 def minmaxscore(
-# dictionary containing values  of a determinant factor, values are identified by offer identifiers as keys
+# a dictionary containing values  of a determinant factor, values are identified by offer identifiers as keys
 offers: Mapping, 
 # binary value indicating whether resulting weights need to be flipped (i.e. subtracted from 1)
 flipped = False) -> Mapping:
@@ -33,9 +33,9 @@ A procedure implementing calculation of the minmax-score weights for a determina
 def aggregate_a_quantity_over_triplegs(
 # array of trip leg identifiers to be aggregated
 tripleg_ids,
-#a dictionary containing weights identified by keys (trip leg key identifiers) that are used as weights in the aggregation. Typically, the duration of trip legs is used as a weight.
+# a dictionary containing weights identified by keys (trip leg key identifiers) that are used as weights in the aggregation. Typically, the duration of trip legs is used as a weight.
 weights,
-# dictionary containing values of a determinant factor (identified by trip leg identifiers) to be aggregated
+# a dictionary containing values of a determinant factor (identified by trip leg identifiers) to be aggregated
 quantity)
 ``` 
 ### Description
