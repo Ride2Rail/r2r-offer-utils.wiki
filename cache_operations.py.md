@@ -2,7 +2,8 @@
 
 Python script ***"cache_operations.py"*** implements the following procedures:
 
-* 'Python
+* 
+'Python
 def extract_data_from_cache(
         # cache identifier
         pa_cache,
