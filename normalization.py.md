@@ -31,9 +31,12 @@ A procedure implementing calculation of the minmax-score weights for a determina
 
 ```Python
 def aggregate_a_quantity_over_triplegs(
-        tripleg_ids,
-        weights,
-        quantity)
+# array of trip leg identifiers to be aggregated
+tripleg_ids,
+#a dictionary containing weights identified by keys (trip leg key identifiers) that are used as weights in the aggregation. Typically, the duration of trip legs is used as a weight.
+weights,
+# dictionary containing values of a determinant factor (identified by trip leg identifiers) to be aggregated
+quantity)
 ``` 
 ### Description
 A procedure implementing aggregation of values of a determinant factor for an offer over trip legs belonging to the offer
