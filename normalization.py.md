@@ -22,7 +22,7 @@ $$
 \frac{1}{2}
 $$
 
-<img src="https://render.githubusercontent.com/render/math?math=e^{i +\pi} =x+1">
+<img src="https://render.githubusercontent.com/render/math?math=N">
 
 # Procedure ***"minmaxscore"***
 
