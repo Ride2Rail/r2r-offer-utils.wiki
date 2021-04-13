@@ -55,4 +55,4 @@ weights,
 quantity)
 ``` 
 ### Description
-A procedure implementing aggregation of values of a determinant factor for an offer over trip legs belonging to the offer
+The procedure implements aggregation of values of a determinant factor for an offer over trip legs belonging to the offer. 
