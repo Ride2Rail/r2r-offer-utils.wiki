@@ -32,7 +32,7 @@ A procedure implements calculation of the minmax-score weights for a determinant
 * <img src="https://render.githubusercontent.com/render/math?math=v^{min} = \min\limits_{i = 1, \dots, N}\{v_i\}"> - minimum value of a determinant factor,
 * <img src="https://render.githubusercontent.com/render/math?math=v^{max} = \max\limits_{i = 1, \dots, N}\{v_i\}"> - maximum value of a determinant factor.
 
-Value of the minmax-score <img src="https://render.githubusercontent.com/render/math?math=s^{minmax}_i"> for the determinant factor associated with the offer <img src="https://render.githubusercontent.com/render/math?math=i = 1, \dots, N"> is calculated following the formula <img src="https://render.githubusercontent.com/render/math?math=s^{minmax}_i = \frac{v_i - v^{min}}{v^{max} - v^{min}}">
+Value of the minmax-score <img src="https://render.githubusercontent.com/render/math?math=s^{minmax}_i"> for the determinant factor associated with the offer <img src="https://render.githubusercontent.com/render/math?math=i = 1, \dots, N"> is calculated following the formula <img src="https://render.githubusercontent.com/render/math?math=s^{minmax}_i = \frac{v_i - v^{min}}{v^{max} - v^{min}}">.
 
 
 # Procedure ***"aggregate_a_quantity_over_triplegs"***
