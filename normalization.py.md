@@ -15,6 +15,10 @@ flipped = False) -> Mapping:
 ### Description
 A procedure implementing calculation of the z-score weights for a determinant factor across all offers.
 
+## Notation
+
+
+
 # Procedure ***"minmaxscore"***
 
 ```Python
