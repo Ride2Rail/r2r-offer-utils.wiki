@@ -18,6 +18,10 @@ A procedure implementing calculation of the z-score weights for a determinant fa
 * $N$ - number of offers with known values of a determinant factor belonging to a mobility request
 * $v_i$ - 
 
+$$
+\frac{1}{2}
+$$
+
 
 # Procedure ***"minmaxscore"***
 
