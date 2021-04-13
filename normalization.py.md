@@ -55,4 +55,16 @@ weights,
 quantity)
 ``` 
 ### Description
-The procedure implements aggregation of values of a determinant factor for an offer over trip legs belonging to the offer. 
+The procedure implements aggregation of values of a determinant factor for an offer over trip legs belonging to the offer. To define mathematically how the values of the minmax-score are calculated, we introduce the following notation: 
+
+* <img src="https://render.githubusercontent.com/render/math?math=M"> - number of trip legs with known values of a determinant factor belonging to an offer.
+* <img src="https://render.githubusercontent.com/render/math?math=w_i"> - value of a weigth determining the importance of trip leg <img src="https://render.githubusercontent.com/render/math?math=i = 1, 'dots, M"> (typically, in calculations the duration of a trip leg is used as a weight),
+* <img src="https://render.githubusercontent.com/render/math?math=q_i"> - value of a determinant factor associated with the trip leg <img src="https://render.githubusercontent.com/render/math?math=i = 1, 'dots, M">.
+
+
+odetermining the importance of trip legs. Typically, in calculations the duration of a trip leg is used as a weight.
+
+
+, determinant factor associated with offer <img src="https://render.githubusercontent.com/render/math?math=i = 1, \dots, N">,
+* <img src="https://render.githubusercontent.com/render/math?math=v^{min} = \min\limits_{i = 1, \dots, N}\{v_i\}"> - minimum value of a determinant factor,
+* <img src="https://render.githubusercontent.com/render/math?math=v^{max} = \max\limits_{i = 1, \dots, N}\{v_i\}"> - maximum value of a determinant factor.
