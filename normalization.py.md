@@ -12,11 +12,11 @@ offers: Mapping,
 flipped = False) -> Mapping:
 ``` 
 
-### Description
+## Description
 A procedure implementing calculation of the z-score weights for a determinant factor across all offers.
 
-## Notation
-
+* $N$ - number of offers with known values of a determinant factor belonging to a mobility request
+* $v_i$ - 
 
 
 # Procedure ***"minmaxscore"***
