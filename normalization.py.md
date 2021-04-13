@@ -13,7 +13,7 @@ flipped = False) -> Mapping:
 ``` 
 
 ## Description
-A procedure implementing calculation of the z-score weights for a determinant factor across all offers. To define mathematically how the values of the z-score are calculated  we introduce the following notation: 
+A procedure implementing calculation of the z-score weights for a determinant factor across all offers. To define mathematically how the values of the z-score are calculated, we introduce the following notation: 
 
 * <img src="https://render.githubusercontent.com/render/math?math=N"> - number of offers with known values of a determinant factor belonging to a mobility request,
 * <img src="https://render.githubusercontent.com/render/math?math=v_i"> - value of a determinant factor associated with offer <img src="https://render.githubusercontent.com/render/math?math=i = 1, \dots, N">,
@@ -21,7 +21,7 @@ A procedure implementing calculation of the z-score weights for a determinant fa
 * <img src="https://render.githubusercontent.com/render/math?math=\sigma"> - standard deviation of the <img src="https://render.githubusercontent.com/render/math?math=v_i"> values for <img src="https://render.githubusercontent.com/render/math?math=i = 1, \dots, N">.
 
 
-If flipped = 0, the value of the z-score <img src="https://render.githubusercontent.com/render/math?math=s^{\text{z-score}}_i"> for the determinant factor associated with the offer <img src="https://render.githubusercontent.com/render/math?math=i = 1, \dots, N"> is calculated following the formula <img src="https://render.githubusercontent.com/render/math?math=s^{\text{z-score}}_i = \frac{v_i - \mu}{\sigma}">, otherwise (flipped = 1) <img src="https://render.githubusercontent.com/render/math?math=s^{\text{z-score}}_i = 1 - \frac{v_i - \mu}{\sigma}">.
+If flipped = 0, the value of the z-score, <img src="https://render.githubusercontent.com/render/math?math=s^{\text{z-score}}_i">, for the determinant factor associated with the offer <img src="https://render.githubusercontent.com/render/math?math=i = 1, \dots, N"> is calculated following the formula <img src="https://render.githubusercontent.com/render/math?math=s^{\text{z-score}}_i = \frac{v_i - \mu}{\sigma}">, otherwise (i.e. if flipped = 1) <img src="https://render.githubusercontent.com/render/math?math=s^{\text{z-score}}_i = 1 - \frac{v_i - \mu}{\sigma}">.
  
 # Procedure ***"minmaxscore"***
 
@@ -33,14 +33,14 @@ offers: Mapping,
 flipped = False) -> Mapping:
 ``` 
 ### Description
-A procedure implements calculation of the minmax-score weights for a determinant factor across all offers. To define mathematically how the values of the minmax-score are calculated  we introduce the following notation: 
+A procedure implements calculation of the minmax-score weights for a determinant factor across all offers. To define mathematically how the values of the minmax-score are calculated, we introduce the following notation: 
 
 * <img src="https://render.githubusercontent.com/render/math?math=N"> - number of offers with known values of a determinant factor belonging to a mobility request,
 * <img src="https://render.githubusercontent.com/render/math?math=v_i"> - value of a determinant factor associated with offer <img src="https://render.githubusercontent.com/render/math?math=i = 1, \dots, N">,
 * <img src="https://render.githubusercontent.com/render/math?math=v^{min} = \min\limits_{i = 1, \dots, N}\{v_i\}"> - minimum value of a determinant factor,
 * <img src="https://render.githubusercontent.com/render/math?math=v^{max} = \max\limits_{i = 1, \dots, N}\{v_i\}"> - maximum value of a determinant factor.
 
-If flipped = 0, the value of the minmax-score <img src="https://render.githubusercontent.com/render/math?math=s^{minmax}_i"> for the determinant factor associated with the offer <img src="https://render.githubusercontent.com/render/math?math=i = 1, \dots, N"> is calculated following the formula <img src="https://render.githubusercontent.com/render/math?math=s^{minmax}_i = \frac{v_i - v^{min}}{v^{max} - v^{min}}">, otherwise (flipped = 1) <img src="https://render.githubusercontent.com/render/math?math=s^{minmax}_i = 1 - \frac{v_i - v^{min}}{v^{max} - v^{min}}">.
+If flipped = 0, the value of the minmax-score, <img src="https://render.githubusercontent.com/render/math?math=s^{minmax}_i">, for the determinant factor associated with the offer <img src="https://render.githubusercontent.com/render/math?math=i = 1, \dots, N"> is calculated following the formula <img src="https://render.githubusercontent.com/render/math?math=s^{minmax}_i = \frac{v_i - v^{min}}{v^{max} - v^{min}}">, otherwise (i.e. if flipped = 1) <img src="https://render.githubusercontent.com/render/math?math=s^{minmax}_i = 1 - \frac{v_i - v^{min}}{v^{max} - v^{min}}">.
 
 
 # Procedure ***"aggregate_a_quantity_over_triplegs"***
