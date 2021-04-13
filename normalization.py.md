@@ -16,7 +16,7 @@ flipped = False) -> Mapping:
 A procedure implementing calculation of the z-score weights for a determinant factor across all offers.
 
 * <img src="https://render.githubusercontent.com/render/math?math=N"> - number of offers with known values of a determinant factor belonging to a mobility request
-* <img src="https://render.githubusercontent.com/render/math?math=v_i"> - 
+* <img src="https://render.githubusercontent.com/render/math?math=v_i"> - value of a determinant factor associated with offer <img src="https://render.githubusercontent.com/render/math?math=i = 1, \dots, N">
  
 
 $$
