@@ -17,6 +17,7 @@ A procedure implementing calculation of the z-score weights for a determinant fa
 
 * <img src="https://render.githubusercontent.com/render/math?math=N"> - number of offers with known values of a determinant factor belonging to a mobility request
 * <img src="https://render.githubusercontent.com/render/math?math=v_i"> - value of a determinant factor associated with offer <img src="https://render.githubusercontent.com/render/math?math=i = 1, \dots, N">
+* <img src="https://render.githubusercontent.com/render/math?math=v_{min} = \min\{v_i\}">
  
 
 $$
