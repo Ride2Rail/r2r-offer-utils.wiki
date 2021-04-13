@@ -25,7 +25,7 @@ offers: Mapping,
 flipped = False) -> Mapping:
 ``` 
 ### Description
-A procedure implements calculation of the minmax-score weights for a determinant factor across all offers. To define it, we introduce the foloowiung notation: 
+A procedure implements calculation of the minmax-score weights for a determinant factor across all offers. To define mathematically how the values of the minmax-score are calculated  we introduce the following notation: 
 
 * <img src="https://render.githubusercontent.com/render/math?math=N"> - number of offers with known values of a determinant factor belonging to a mobility request
 * <img src="https://render.githubusercontent.com/render/math?math=v_i"> - value of a determinant factor associated with offer <img src="https://render.githubusercontent.com/render/math?math=i = 1, \dots, N">
