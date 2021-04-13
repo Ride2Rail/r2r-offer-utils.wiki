@@ -21,7 +21,7 @@ A procedure implementing calculation of the z-score weights for a determinant fa
 * <img src="https://render.githubusercontent.com/render/math?math=\sigma"> - standard deviation of the <img src="https://render.githubusercontent.com/render/math?math=v_i"> values for <img src="https://render.githubusercontent.com/render/math?math=i = 1, \dots, N">.
 
 
-If flipped = 0, the value of the z-score <img src="https://render.githubusercontent.com/render/math?math=s^{z-score}_i"> for the determinant factor associated with the offer <img src="https://render.githubusercontent.com/render/math?math=i = 1, \dots, N"> is calculated following the formula <img src="https://render.githubusercontent.com/render/math?math=s^{z-score}_i = \frac{v_i - \mu}{\sigma}">, otherwise (flipped = 1) <img src="https://render.githubusercontent.com/render/math?math=s^{z-score}_i = 1 - \frac{v_i - \mu}{\sigma}">.
+If flipped = 0, the value of the z-score <img src="https://render.githubusercontent.com/render/math?math=s^{z-score}_i"> for the determinant factor associated with the offer <img src="https://render.githubusercontent.com/render/math?math=i = 1, \dots, N"> is calculated following the formula <img src="https://render.githubusercontent.com/render/math?math=s^{\text{z-score}}_i = \frac{v_i - \mu}{\sigma}">, otherwise (flipped = 1) <img src="https://render.githubusercontent.com/render/math?math=s^{\text{z-score}}_i = 1 - \frac{v_i - \mu}{\sigma}">.
  
 # Procedure ***"minmaxscore"***
 
