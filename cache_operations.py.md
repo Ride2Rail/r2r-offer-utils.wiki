@@ -17,7 +17,7 @@ def extract_data_from_cache(
 ``` 
 
 ### Description
-A simple procedure to extract data from the cache. The procedure is applicable inside a feature collector to extract values of selected determinant factors (attributes) at the offer and at the tripleg level.
+A procedure to extract data from the cache. The procedure is applicable inside a feature collector to extract values of selected determinant factors (attributes) at the offer and at the tripleg level.
 
 ### Outputs
 * ***output_offer_level_items*** - dictionary containing values of requested attributed at the offer level. It contains a list of offer identifiers named "offer_ids" and dictionaries containing values of requested attributes identified by offer id
@@ -53,7 +53,7 @@ def store_simple_data_to_cache(
     pa_sub_key)
 ``` 
 ### Description
-A simple procedure to store data to the cache.
+A procedure to store data to the cache.
 
 ### Outputs
 
