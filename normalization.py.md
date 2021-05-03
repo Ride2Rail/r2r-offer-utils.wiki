@@ -49,7 +49,8 @@ If flipped = 0, the value of the minmax-score, <img src="https://render.githubus
 def aggregate_a_quantity_over_triplegs(
 # array of trip leg identifiers to be aggregated
 tripleg_ids,
-# a dictionary containing weights identified by keys (trip leg key identifiers) that are used as weights in the aggregation. Typically, the duration of trip legs is used as a weight.
+# a dictionary containing weights identified by keys (trip leg key identifiers) that are used as weights 
+# in the aggregation. Typically, the duration of trip legs is used as a weight.
 weights,
 # a dictionary containing values of a determinant factor (identified by trip leg identifiers) to be aggregated
 quantity)
