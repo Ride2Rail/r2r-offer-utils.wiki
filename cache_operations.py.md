@@ -54,7 +54,8 @@ def store_simple_data_to_cache(
     pa_request_id,
     # dictionary containing data indexed by offer ids that are supposed to be stored to cache
     pa_data,
-    # subkey (final part of the composite key) that is added to request_id and offer_id under which the data is stored in the cache
+    # subkey (final part of the composite key) that is added to request_id and offer_id
+    # under which the data is stored in the cache
     pa_sub_key)
 ``` 
 ### Description
